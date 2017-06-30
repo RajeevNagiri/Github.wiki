@@ -1,7 +1,7 @@
-Developers
-Nagiri Rajeev
-K Pradeep Kumar
-Sameena A Rahiman
+Developers:
+Nagiri Rajeev,
+K Pradeep Kumar,
+Sameena A Rahiman.
 
 
 Duration : 25 Man hours(Max)
